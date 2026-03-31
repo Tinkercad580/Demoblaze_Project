@@ -1,0 +1,95 @@
+2026-03-31 15:11:00 INFO  [main] utilities.Log4jUtility - ExtentReports initialized.
+2026-03-31 15:11:01 INFO  [main] utilities.Log4jUtility - Excel Read - Username: tinkercad580@gmail.com | Password: tinkercad580
+2026-03-31 15:11:01 INFO  [main] utilities.Log4jUtility - Excel Read - Order: BMW | India | Mumbai | 1234567890123450 | March | 2026
+2026-03-31 15:11:05 INFO  [main] utilities.Log4jUtility - Browser launched. URL: https://www.demoblaze.com/index.html
+2026-03-31 15:11:05 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:11:05 INFO  [main] utilities.Log4jUtility - TEST STARTED: testPlaceOrderFlow
+2026-03-31 15:11:05 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:11:14 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step1_Login_Success_31-03-2026_15-11-14.png
+2026-03-31 15:11:14 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 1: Logged in. Welcome tinkercad580@gmail.com
+2026-03-31 15:11:22 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step2_Phone_ProductPage_31-03-2026_15-11-22.png
+2026-03-31 15:11:24 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 2: Phone added to cart.
+2026-03-31 15:11:34 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step3_Laptop_ProductPage_31-03-2026_15-11-34.png
+2026-03-31 15:11:37 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 3: Laptop added to cart.
+2026-03-31 15:11:47 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step4_Monitor_ProductPage_31-03-2026_15-11-46.png
+2026-03-31 15:11:49 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 4: Monitor added to cart.
+2026-03-31 15:12:14 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step5_Cart_Page_31-03-2026_15-12-14.png
+2026-03-31 15:12:24 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/FAILED_Screenshot_31-03-2026_15-12-24.png
+2026-03-31 15:12:24 ERROR [main] utilities.Log4jUtility - FAIL ❌ TEST FAILED: Expected condition failed: waiting for visibility of element located by By.cssSelector: #tbodyid tr (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64742}, goog:processID: 12552, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64742/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 95864576067d0ec8582a4cfd03566058
+2026-03-31 15:12:24 INFO  [main] utilities.Log4jUtility - Excel Result Written: FAIL
+2026-03-31 15:12:24 INFO  [main] utilities.Log4jUtility - Browser closed.
+2026-03-31 15:12:25 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:12:25 INFO  [main] utilities.Log4jUtility - TEST ENDED:   testPlaceOrderFlow
+2026-03-31 15:12:25 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:12:25 INFO  [main] utilities.Log4jUtility - ExtentReport saved in reports/ folder.
+2026-03-31 15:12:44 INFO  [main] utilities.Log4jUtility - ExtentReports initialized.
+2026-03-31 15:12:44 INFO  [main] utilities.Log4jUtility - Excel Read - Username: tinkercad580@gmail.com | Password: tinkercad580
+2026-03-31 15:12:44 INFO  [main] utilities.Log4jUtility - Excel Read - Order: BMW | India | Mumbai | 1234567890123450 | March | 2026
+2026-03-31 15:12:47 INFO  [main] utilities.Log4jUtility - Browser launched. URL: https://www.demoblaze.com/index.html
+2026-03-31 15:12:47 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:12:47 INFO  [main] utilities.Log4jUtility - TEST STARTED: testPlaceOrderFlow
+2026-03-31 15:12:47 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:13:06 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/FAILED_Screenshot_31-03-2026_15-13-06.png
+2026-03-31 15:13:06 ERROR [main] utilities.Log4jUtility - FAIL ❌ TEST FAILED: Expected condition failed: waiting for visibility of element located by By.id: nameofuser (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64935}, goog:processID: 1260, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64935/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a7ad96a685714084b0da98c98599d87
+2026-03-31 15:13:06 INFO  [main] utilities.Log4jUtility - Excel Result Written: FAIL
+2026-03-31 15:13:06 INFO  [main] utilities.Log4jUtility - Browser closed.
+2026-03-31 15:13:07 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:13:07 INFO  [main] utilities.Log4jUtility - TEST ENDED:   testPlaceOrderFlow
+2026-03-31 15:13:07 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:13:07 INFO  [main] utilities.Log4jUtility - ExtentReport saved in reports/ folder.
+2026-03-31 15:23:31 INFO  [main] utilities.Log4jUtility - ExtentReports initialized.
+2026-03-31 15:23:32 INFO  [main] utilities.Log4jUtility - Excel Read - Username: tinkercad580@gmail.com | Password: tinkercad580
+2026-03-31 15:23:32 INFO  [main] utilities.Log4jUtility - Excel Read - Order: BMW | India | Mumbai | 1234567890123450 | March | 2026
+2026-03-31 15:23:35 INFO  [main] utilities.Log4jUtility - Browser launched. URL: https://www.demoblaze.com/index.html
+2026-03-31 15:23:35 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:23:35 INFO  [main] utilities.Log4jUtility - TEST STARTED: testPlaceOrderFlow
+2026-03-31 15:23:35 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:23:35 INFO  [main] utilities.Log4jUtility - STEP 1: Opening login modal...
+2026-03-31 15:23:37 INFO  [main] utilities.Log4jUtility - Login modal is visible.
+2026-03-31 15:23:43 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step1_Login_Success_31-03-2026_15-23-43.png
+2026-03-31 15:23:43 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 1: Welcome tinkercad580@gmail.com
+2026-03-31 15:23:43 INFO  [main] utilities.Log4jUtility - STEP 2: Phones category...
+2026-03-31 15:23:50 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step2_Phone_ProductPage_31-03-2026_15-23-50.png
+2026-03-31 15:23:53 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 2: Samsung galaxy s6 added. Alert: Product added.
+2026-03-31 15:23:55 INFO  [main] utilities.Log4jUtility - STEP 3: Laptops category...
+2026-03-31 15:24:02 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step3_Laptop_ProductPage_31-03-2026_15-24-02.png
+2026-03-31 15:24:04 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 3: Sony vaio i5 added. Alert: Product added.
+2026-03-31 15:24:07 INFO  [main] utilities.Log4jUtility - STEP 4: Monitors category...
+2026-03-31 15:24:14 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step4_Monitor_ProductPage_31-03-2026_15-24-14.png
+2026-03-31 15:24:16 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 4: Apple monitor 24 added. Alert: Product added.
+2026-03-31 15:24:16 INFO  [main] utilities.Log4jUtility - STEP 5: Navigating to Cart page...
+2026-03-31 15:24:21 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step5_Cart_Page_31-03-2026_15-24-21.png
+2026-03-31 15:24:21 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 5: Cart items = 3 | Total = $1550
+2026-03-31 15:24:21 INFO  [main] utilities.Log4jUtility - STEP 6: Clicking Place Order button...
+2026-03-31 15:24:25 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step6_PlaceOrder_Modal_Opened_31-03-2026_15-24-24.png
+2026-03-31 15:24:25 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 6: Modal opened. Total: 1550
+2026-03-31 15:24:25 INFO  [main] utilities.Log4jUtility - STEP 7: Filling order form from Excel data...
+2026-03-31 15:24:29 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step7_OrderForm_Filled_31-03-2026_15-24-29.png
+2026-03-31 15:24:29 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 7: Form filled. Name=BMW | Country=India | City=Mumbai | Card=1234567890123450 | Month=March | Year=2026
+2026-03-31 15:24:29 INFO  [main] utilities.Log4jUtility - STEP 8: Clicking Purchase button...
+2026-03-31 15:24:33 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step9_Purchase_Confirmation_Popup_31-03-2026_15-24-33.png
+2026-03-31 15:24:33 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 9: Thank you for your purchase!
+2026-03-31 15:24:33 INFO  [main] utilities.Log4jUtility - Order Details: Id: 7432918
+Amount: 1550 USD
+Card Number: 1234567890123450
+Name: BMW
+Date: 31/2/2026
+2026-03-31 15:24:37 INFO  [main] utilities.Log4jUtility - Screenshot saved: screenshots/Step10_After_Confirmation_OK_31-03-2026_15-24-37.png
+2026-03-31 15:24:37 INFO  [main] utilities.Log4jUtility - PASS ✅ STEP 10: Popup dismissed.
+2026-03-31 15:24:37 INFO  [main] utilities.Log4jUtility - PASS ✅ TEST PASSED: Full place order flow completed.
+2026-03-31 15:24:37 INFO  [main] utilities.Log4jUtility - Excel Result Written: PASS
+2026-03-31 15:24:37 INFO  [main] utilities.Log4jUtility - Browser closed.
+2026-03-31 15:24:37 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:24:37 INFO  [main] utilities.Log4jUtility - TEST ENDED:   testPlaceOrderFlow
+2026-03-31 15:24:37 INFO  [main] utilities.Log4jUtility - ========================================
+2026-03-31 15:24:37 INFO  [main] utilities.Log4jUtility - ExtentReport saved in reports/ folder.
